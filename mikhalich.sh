@@ -12,7 +12,7 @@ VERSION="1.4.4"
 
 # Если выложишь скрипт на GitHub (raw-ссылка) — впиши её сюда.
 # Тогда заработает пункт «Обновить скрипт» и установка одной командой.
-SCRIPT_URL=""
+SCRIPT_URL="https://raw.githubusercontent.com/mihalichbost/mikhalich/main/mikhalich.sh"
 
 CONF="/etc/mikhalich.conf"
 BIN="/usr/local/bin/mikhalich"
